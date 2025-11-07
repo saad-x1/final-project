@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h3>Login Form</h3>
+  Name: <input id="name"><br><br>
+  Age: <input id="age" type="number"><br><br>
+  <button onclick="check()">Submit</button>
+  <p id="msg"></p>
+
+  <script>
+    function check() {
+      let n = document.getElementById("name").value.trim();
+      let a = parseInt(document.getElementById("age").value);
+      let m = document.getElementById("msg");
+      if (!n) m.textContent = "Enter name";
+      else if (isNaN(a) || a < 18) m.textContent = "Must be 18 or older";
+      else m.textContent = "Welcome, " + n + "!";
+    }
+  </script>
+</body>
+</html>
