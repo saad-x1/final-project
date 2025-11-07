@@ -119,5 +119,18 @@ width: auto;
 
 height: 100vh;
 
+    main_row img{
+              width: auto;
+              height: 100vh;
 
+            }
+
+            .about{
+              background-color: #313552;
+              border-radius: 0.5 rem;
+            }
+
+            .card{
+              border-bottom: 8px solid #f5b
+            }
 }
